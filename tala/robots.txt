@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /build
+Disallow: /dashboard

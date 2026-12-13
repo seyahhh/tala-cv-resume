@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tutorial – Tala</title>
+  <meta name="description" content="A one-minute guide to building your resume: privacy, the dashboard, filling in sections, templates, and downloading.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#2e7d32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/tutorial.css">
+  <script type="module" src="js/tutorial.js"></script>
+</head>
+<body class="tut">
+  <a class="skip-link" href="#main">Skip to tutorial</a>
+  <header class="tut-head">
+    <a class="logo" href="/" aria-label="Tala, CV and Resume Maker, home">
+      <svg aria-hidden="true" focusable="false" width="32" height="32" viewBox="0 0 32 32"><rect x="5" y="3" width="20" height="26" rx="4" fill="#2e7d32"/><rect x="9" y="9" width="12" height="2.5" rx="1.25" fill="#fff"/><rect x="9" y="14" width="12" height="2" rx="1" fill="#c8e6c9"/><rect x="9" y="18" width="8" height="2" rx="1" fill="#c8e6c9"/><path d="M22 21c4-1 6 1 7 4-3 1-6 0-7-4Z" fill="#66bb6a"/></svg>
+      <span class="logo-text"><span class="logo-name">Tala</span><span class="logo-sub">CV &amp; Resume Maker</span></span>
+    </a>
+    <a class="btn btn-secondary btn-small exit-btn" id="exit-btn" href="dashboard">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7l-1.4-1.4L9.2 12 2.9 5.7l1.4-1.4 6.3 6.3 6.3-6.3z"/></svg>
+      Exit tutorial
+    </a>
+  </header>
+
+  <main id="main" class="tut-main">
+    <section class="tut-card" aria-labelledby="tut-title">
+      <div class="tut-top">
+        <h1 id="tut-title" class="tut-title">Tutorial</h1>
+        <p class="tut-count" id="tut-count">Slide 1 of 6</p>
+      </div>
+      <div class="tut-progress" aria-hidden="true"><span id="tut-bar"></span></div>
+
+      <article class="slide" id="slide-1" data-name="Make your resume or CV in a few simple steps" aria-labelledby="slide-1-title">
+        <div class="slide-visual" aria-hidden="true"><svg viewBox="0 0 240 200"><rect x="70" y="18" width="100" height="140" rx="10" fill="#fff" stroke="#dfe6e0" stroke-width="2"/><circle cx="96" cy="46" r="12" fill="#c8e6c9"/><rect x="114" y="38" width="44" height="7" rx="3.5" fill="#2e7d32"/><rect x="114" y="50" width="30" height="5" rx="2.5" fill="#dfe6e0"/><rect x="84" y="72" width="72" height="2" fill="#c8e6c9"/><rect x="84" y="82" width="72" height="5" rx="2.5" fill="#dfe6e0"/><rect x="84" y="92" width="60" height="5" rx="2.5" fill="#dfe6e0"/><rect x="84" y="108" width="36" height="6" rx="3" fill="#2e7d32"/><rect x="84" y="120" width="72" height="5" rx="2.5" fill="#dfe6e0"/><rect x="84" y="130" width="54" height="5" rx="2.5" fill="#dfe6e0"/><circle cx="178" cy="150" r="24" fill="#2e7d32"/><path d="m167 150 8 8 15-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="slide-text">
+          <h2 id="slide-1-title" tabindex="-1">Make your resume or CV in a few simple steps</h2>
+          <p class="slide-lead">This short tutorial shows how the builder works. It takes about a minute, and you can exit at any time.</p>
+          <ul class="tick-list"><li>Fill in your details one section at a time.</li><li>See your resume update as you type.</li><li>Download it as a PDF or image when you are done.</li></ul>
+        </div>
+      </article>
+
+      <article class="slide" id="slide-2" data-name="Your details stay private" aria-labelledby="slide-2-title" hidden>
+        <div class="slide-visual" aria-hidden="true"><svg viewBox="0 0 240 200"><circle cx="120" cy="100" r="80" fill="#e8f5e9"/><path d="M120 38 72 58v33c0 30 20 57 48 66 28-9 48-36 48-66V58l-48-20Z" fill="#2e7d32"/><path d="m102 100 13 13 25-27" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="slide-text">
+          <h2 id="slide-2-title" tabindex="-1">Your details stay private</h2>
+          <p class="slide-lead">Your resume holds personal information, so the builder never sends it anywhere.</p>
+          <ul class="tick-list"><li>Nothing is uploaded to a server, and there is no sign-up.</li><li>A refresh keeps your progress. Closing the tab deletes it.</li><li>Everything is cleared right after you download your resume.</li></ul>
+        </div>
+      </article>
+
+      <article class="slide" id="slide-3" data-name="Start from the dashboard" aria-labelledby="slide-3-title" hidden>
+        <div class="slide-visual" aria-hidden="true"><svg viewBox="0 0 240 200"><rect x="20" y="24" width="200" height="152" rx="14" fill="#e8f5e9"/><rect x="34" y="38" width="104" height="66" rx="10" fill="#fff"/><rect x="44" y="50" width="26" height="36" rx="3" fill="#dfe6e0"/><rect x="78" y="54" width="50" height="6" rx="3" fill="#2e7d32"/><rect x="78" y="68" width="50" height="6" rx="3" fill="#c8e6c9"/><rect x="78" y="68" width="30" height="6" rx="3" fill="#2e7d32"/><rect x="146" y="38" width="60" height="66" rx="10" fill="#fff"/><rect x="154" y="48" width="44" height="10" rx="5" fill="#e8f5e9"/><rect x="154" y="64" width="44" height="10" rx="5" fill="#e8f5e9"/><rect x="154" y="80" width="44" height="10" rx="5" fill="#e8f5e9"/><rect x="34" y="112" width="172" height="52" rx="10" fill="#fff"/><rect x="44" y="120" width="30" height="36" rx="3" fill="#dfe6e0"/><rect x="82" y="120" width="30" height="36" rx="3" fill="#dfe6e0"/><rect x="120" y="120" width="30" height="36" rx="3" fill="#dfe6e0"/><rect x="158" y="120" width="30" height="36" rx="3" stroke="#2e7d32" stroke-width="3" fill="#dfe6e0"/></svg></div>
+        <div class="slide-text">
+          <h2 id="slide-3-title" tabindex="-1">Start from the dashboard</h2>
+          <p class="slide-lead">The dashboard is your home base while you work.</p>
+          <ul class="tick-list"><li>Progress shows which sections are complete.</li><li>The checklist gives tips, such as a summary that is too long.</li><li>Choose whether you are making a resume, an academic CV, or a Philippine-style CV.</li><li>Quick actions let you continue, start over, or change the paper size.</li><li>The template gallery lets you switch layouts anytime.</li></ul>
+        </div>
+      </article>
+
+      <article class="slide" id="slide-4" data-name="Choose resume or CV, then a template" aria-labelledby="slide-4-title" hidden>
+        <div class="slide-visual" aria-hidden="true"><svg viewBox="0 0 240 200"><g><rect x="18" y="40" width="62" height="88" rx="6" fill="#fff" stroke="#dfe6e0" stroke-width="2"/><rect x="34" y="52" width="30" height="5" rx="2.5" fill="#33403a"/><rect x="28" y="64" width="42" height="1.5" fill="#33403a"/><rect x="28" y="70" width="42" height="4" rx="2" fill="#dfe6e0"/><rect x="28" y="78" width="34" height="4" rx="2" fill="#dfe6e0"/></g><g><rect x="89" y="30" width="62" height="88" rx="6" fill="#fff" stroke="#2e7d32" stroke-width="3"/><rect x="89" y="30" width="22" height="88" rx="6" fill="#1f2b3a"/><circle cx="100" cy="46" r="7" fill="#64748b"/><rect x="117" y="44" width="28" height="5" rx="2.5" fill="#33403a"/><rect x="117" y="56" width="28" height="4" rx="2" fill="#dfe6e0"/></g><g><rect x="160" y="40" width="62" height="88" rx="6" fill="#eef3f9" stroke="#dfe6e0" stroke-width="2"/><rect x="168" y="50" width="16" height="20" rx="3" fill="#1e3a5f"/><rect x="190" y="54" width="26" height="5" rx="2.5" fill="#33403a"/><rect x="168" y="78" width="46" height="1.5" fill="#1e3a5f"/></g><rect x="60" y="148" width="120" height="30" rx="15" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/><rect x="74" y="160" width="60" height="6" rx="3" fill="#2e7d32"/><path d="m158 159 5 5 5-5" fill="none" stroke="#2e7d32" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+        <div class="slide-text">
+          <h2 id="slide-4-title" tabindex="-1">Choose resume or CV, then a template</h2>
+          <p class="slide-lead">Start by choosing the document you need. Each one has its own sections and templates, and you can switch anytime without losing your entries.</p>
+          <ul class="tick-list"><li>Resume: short and targeted, usually 1 to 2 pages, for most job applications.</li><li>Academic CV: a full record of education, research, and teaching.</li><li>Philippine-style CV: formal photo, personal information, and a signed certification.</li><li>Then pick a template and paper size: A4, short bond, long bond, or US Legal.</li></ul>
+        </div>
+      </article>
+
+      <article class="slide" id="slide-5" data-name="Fill in one section at a time" aria-labelledby="slide-5-title" hidden>
+        <div class="slide-visual" aria-hidden="true"><svg viewBox="0 0 240 200"><rect x="16" y="30" width="100" height="140" rx="12" fill="#fff" stroke="#dfe6e0" stroke-width="2"/><rect x="28" y="44" width="40" height="6" rx="3" fill="#33403a"/><rect x="28" y="56" width="76" height="16" rx="5" fill="#fff" stroke="#6b7f71" stroke-width="2"/><rect x="28" y="82" width="40" height="6" rx="3" fill="#33403a"/><rect x="28" y="94" width="76" height="16" rx="5" fill="#fff" stroke="#b42318" stroke-width="2.5"/><rect x="28" y="114" width="60" height="5" rx="2.5" fill="#b42318"/><rect x="28" y="130" width="56" height="14" rx="7" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/><rect x="33" y="134" width="6" height="6" rx="1.5" fill="#2e7d32"/><rect x="132" y="30" width="92" height="130" rx="8" fill="#fff" stroke="#dfe6e0" stroke-width="2"/><rect x="152" y="46" width="52" height="7" rx="3.5" fill="#33403a"/><rect x="144" y="62" width="68" height="2" fill="#33403a"/><rect x="144" y="70" width="68" height="5" rx="2.5" fill="#dfe6e0"/><rect x="144" y="80" width="56" height="5" rx="2.5" fill="#dfe6e0"/><path d="M118 98h10" stroke="#2e7d32" stroke-width="3" stroke-linecap="round"/><path d="m124 93 5 5-5 5" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="slide-text">
+          <h2 id="slide-5-title" tabindex="-1">Fill in one section at a time</h2>
+          <p class="slide-lead">Each step has hints and examples, and your resume preview updates as you type.</p>
+          <ul class="tick-list"><li>If something is missing or in the wrong format, an error message tells you how to fix it.</li><li>If a field does not apply to you, select "Not applicable" and it is left off your resume.</li><li>On a phone, use the Edit and Preview buttons to switch views.</li></ul>
+        </div>
+      </article>
+
+      <article class="slide" id="slide-6" data-name="Download and apply" aria-labelledby="slide-6-title" hidden>
+        <div class="slide-visual" aria-hidden="true"><svg viewBox="0 0 240 200"><circle cx="120" cy="100" r="80" fill="#e8f5e9"/><rect x="88" y="42" width="64" height="86" rx="8" fill="#fff" stroke="#dfe6e0" stroke-width="2"/><rect x="100" y="56" width="40" height="6" rx="3" fill="#33403a"/><rect x="100" y="70" width="40" height="4" rx="2" fill="#dfe6e0"/><rect x="100" y="80" width="32" height="4" rx="2" fill="#dfe6e0"/><circle cx="148" cy="128" r="24" fill="#2e7d32"/><path d="M148 116v22m-9-9 9 9 9-9" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="slide-text">
+          <h2 id="slide-6-title" tabindex="-1">Download and apply</h2>
+          <p class="slide-lead">When every section is complete, download your resume and send it with your application.</p>
+          <ul class="tick-list"><li>Save as PDF to keep text readable by hiring systems.</li><li>Save as an image for sharing in chats or job portals that ask for one.</li><li>Your details are cleared after you download, so keep your file safe.</li></ul>
+        </div>
+      </article>
+
+      <div class="tut-nav">
+        <button type="button" class="btn btn-secondary" id="tut-back">Back</button>
+        <ol class="dots" id="dots" aria-label="Go to slide"></ol>
+        <button type="button" class="btn btn-primary" id="tut-next">Next</button>
+        <a class="btn btn-pill btn-primary" id="tut-finish" href="build" hidden>
+          Start building
+          <span class="btn-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span>
+        </a>
+      </div>
+    </section>
+    <p class="tut-hint">Tip: use the Left and Right arrow keys to move between slides. Press Esc to exit.</p>
+  </main>
+
+  <div class="visually-hidden" id="sr-status" role="status" aria-live="polite"></div>
+</body>
+</html>

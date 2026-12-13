@@ -1,0 +1,10 @@
+{
+  "name": "tala-cv-resume",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tala: CV & Resume Maker. Static site, no build step.",
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "start": "npx serve . -l 3000"
+  }
+}

@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tala – Free, private CV and resume maker</title>
+  <meta name="description" content="Make a job-ready resume or CV in minutes. Choose a template and paper size, then download as PDF or image. Free, no sign-up, and your details never leave your device.">
+  <meta name="theme-color" content="#2e7d32">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tala – Free, private CV and resume maker">
+  <meta property="og:description" content="Choose a template, fill in your details, download as PDF or image. Nothing is saved.">
+  <meta property="og:image" content="/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <script type="module" src="js/nav.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container bar">
+      <a class="logo" href="/" aria-label="Tala, CV and Resume Maker, home">
+        <svg aria-hidden="true" focusable="false" width="32" height="32" viewBox="0 0 32 32"><rect x="5" y="3" width="20" height="26" rx="4" fill="#2e7d32"/><rect x="9" y="9" width="12" height="2.5" rx="1.25" fill="#fff"/><rect x="9" y="14" width="12" height="2" rx="1" fill="#c8e6c9"/><rect x="9" y="18" width="8" height="2" rx="1" fill="#c8e6c9"/><path d="M22 21c4-1 6 1 7 4-3 1-6 0-7-4Z" fill="#66bb6a"/></svg>
+        <span class="logo-text"><span class="logo-name">Tala</span><span class="logo-sub">CV &amp; Resume Maker</span></span>
+      </a>
+      <button type="button" class="btn btn-ghost btn-small menu-toggle" aria-expanded="false" aria-controls="site-nav">
+        <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+        Menu
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#resume-or-cv">Resume or CV</a></li>
+          <li><a href="#templates">Formats</a></li>
+          <li><a href="#privacy">Privacy</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="tutorial?from=home">Tutorial</a></li>
+        </ul>
+        <a class="btn btn-primary btn-small" href="dashboard">Start building</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: purpose + primary action -->
+    <section class="container hero" aria-labelledby="hero-title">
+      <svg class="hero-hills" aria-hidden="true" focusable="false" viewBox="0 0 1200 400" preserveAspectRatio="none">
+        <path d="M0 260 C 200 200, 380 300, 600 240 S 1000 180, 1200 240 L1200 400 L0 400Z" fill="rgb(255 255 255 / .06)"/>
+        <path d="M0 320 C 260 260, 460 360, 720 300 S 1050 270, 1200 310 L1200 400 L0 400Z" fill="rgb(255 255 255 / .08)"/>
+      </svg>
+
+      <div class="hero-copy">
+        <p class="chip"><span class="dot" aria-hidden="true"></span> Free · No sign-up · Nothing saved</p>
+        <h1 id="hero-title">Build a resume or CV that gets you noticed</h1>
+        <p class="lead">Choose a resume, an academic CV, or a Philippine-style CV. Fill in your details step by step, pick a template, and download it as a PDF or image. Made for students, fresh graduates, and working applicants.</p>
+        <div class="hero-actions">
+          <a class="btn btn-pill btn-light" href="dashboard">
+            Start building
+            <span class="btn-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span>
+          </a>
+          <a class="hero-link" href="#templates">See the templates</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="mock-resume">
+          <div class="mr-head">
+            <div class="mr-photo"></div>
+            <div><div class="mr-line w60 dark"></div><div class="mr-line w40"></div></div>
+          </div>
+          <div class="mr-rule"></div>
+          <div class="mr-line w90"></div><div class="mr-line w80"></div><div class="mr-line w85"></div>
+          <div class="mr-rule"></div>
+          <div class="mr-line w50 dark"></div><div class="mr-line w90"></div><div class="mr-line w70"></div>
+          <div class="mr-line w50 dark"></div><div class="mr-line w80"></div>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Ready to download as</p>
+          <p class="stat-value">PDF · PNG · JPG</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value proposition -->
+    <section class="container section" aria-labelledby="why-title">
+      <div class="section-head">
+        <h2 id="why-title">Why applicants use this builder</h2>
+        <p>Everything you need for a clean, professional resume, with nothing you need to sign up for.</p>
+      </div>
+      <ul class="value-grid">
+        <li class="value-card">
+          <span class="icon-badge" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1 3 5v6c0 5.6 3.8 10.7 9 12 5.2-1.3 9-6.4 9-12V5l-9-4Zm-1.2 15.2-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z"/></svg></span>
+          <h3>Private by design</h3>
+          <p>Your details stay in your browser tab. Nothing is uploaded, and everything is cleared when you export.</p>
+        </li>
+        <li class="value-card">
+          <span class="icon-badge" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm-1 7V3.5L18.5 9H13ZM8 13h8v2H8v-2Zm0 4h5v2H8v-2Z"/></svg></span>
+          <h3>Readable by hiring systems</h3>
+          <p>Templates use real text, not pictures of text, so applicant tracking systems and screen readers can read them.</p>
+        </li>
+        <li class="value-card">
+          <span class="icon-badge" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M6 2h9l5 5v15H6V2Zm8 1.5V8h4.5L14 3.5ZM2 6h2v16h12v2H2V6Z"/></svg></span>
+          <h3>Any paper size</h3>
+          <p>A4, short bond, long bond, or US Legal. The preview shows exactly how your resume will print.</p>
+        </li>
+        <li class="value-card">
+          <span class="icon-badge" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm9 7v2h-6v11h-2v-5h-2v5H9V11H3V9h18Z"/></svg></span>
+          <h3>Accessible for everyone</h3>
+          <p>Works with a keyboard and screen readers, supports dark mode, and fits phones, tablets, and laptops.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Resume vs CV -->
+    <section class="container section" id="resume-or-cv" aria-labelledby="compare-title">
+      <div class="section-head">
+        <h2 id="compare-title">Resume or CV? They are different</h2>
+        <p>Choose the document the employer or school asks for. The builder shows the right sections for each one.</p>
+      </div>
+      <ul class="compare-grid">
+        <li class="compare-card">
+          <p class="compare-tag">Resume</p>
+          <h3>Short and targeted</h3>
+          <p>A focused summary of the skills and experience that match one kind of job.</p>
+          <ul class="compare-list"><li>Usually 1 to 2 pages</li><li>Skills and work experience first</li><li>Photo optional</li></ul>
+          <p class="compare-best"><strong>Best for:</strong> private companies and online applications.</p>
+        </li>
+        <li class="compare-card">
+          <p class="compare-tag">Academic CV</p>
+          <h3>Complete academic record</h3>
+          <p>Everything about your academic life, listed in full and kept up to date over the years.</p>
+          <ul class="compare-list"><li>No page limit</li><li>Education, research and publications first</li><li>Usually no photo</li></ul>
+          <p class="compare-best"><strong>Best for:</strong> graduate school, scholarships, research and teaching posts.</p>
+        </li>
+        <li class="compare-card">
+          <p class="compare-tag">Philippine-style CV</p>
+          <h3>Formal and detailed</h3>
+          <p>The format many local employers and government offices expect, close to a biodata.</p>
+          <ul class="compare-list"><li>Formal 2 × 2 photo</li><li>Full personal information</li><li>Trainings, references and a signed certification</li></ul>
+          <p class="compare-best"><strong>Best for:</strong> local employers, government offices, and agencies.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Journey -->
+    <section class="section section-tint" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="how-title">How it works</h2>
+          <p>Four steps from a blank page to a finished resume or CV.</p>
+        </div>
+        <div class="process">
+          <ol class="process-list">
+            <li class="process-step">
+              <span class="step-badge" aria-hidden="true">01</span>
+              <div><h3>Choose resume or CV</h3><p>Pick the document you need, then fill in one section at a time with examples to guide you.</p></div>
+            </li>
+            <li class="process-step">
+              <span class="step-badge" aria-hidden="true">02</span>
+              <div><h3>Choose a template</h3><p>Pick a layout with or without a photo. Switch anytime without retyping.</p></div>
+            </li>
+            <li class="process-step">
+              <span class="step-badge" aria-hidden="true">03</span>
+              <div><h3>Make it yours</h3><p>Adjust colors, fonts, spacing, and the order of sections.</p></div>
+            </li>
+            <li class="process-step">
+              <span class="step-badge" aria-hidden="true">04</span>
+              <div><h3>Download and apply</h3><p>Save as PDF or image. Your details are cleared right after.</p></div>
+            </li>
+          </ol>
+          <div class="process-visual" aria-hidden="true">
+            <div class="mock-resume small">
+              <div class="mr-line w60 dark"></div><div class="mr-line w40"></div>
+              <div class="mr-rule"></div>
+              <div class="mr-line w90"></div><div class="mr-line w80"></div>
+              <div class="mr-rule"></div>
+              <div class="mr-line w50 dark"></div><div class="mr-line w90"></div><div class="mr-line w70"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Templates -->
+    <section class="container section" id="templates" aria-labelledby="tpl-title">
+      <div class="section-head">
+        <h2 id="tpl-title">20 formats for resumes and CVs</h2>
+        <p>Each document type has its own set of templates. Switch anytime and your details carry over.</p>
+      </div>
+      <h3 class="tpl-group">Resume formats <span class="count">(10)</span></h3>
+      <ul class="tpl-grid">
+          <li class="tpl-card">
+            <img src="images/templates/ats.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Plain ATS</h4>
+            <p class="tpl-tags"><span class="badge">No photo</span></p>
+            <p>Best for online applications screened by software.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/classic.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Classic professional</h4>
+            <p class="tpl-tags"><span class="badge">No photo</span></p>
+            <p>Best for accounting, finance, and office roles that value a clean, traditional look.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/timeline.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Timeline</h4>
+            <p class="tpl-tags"><span class="badge">No photo</span></p>
+            <p>Best for showing career progress across several roles.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/sidebar.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Dark sidebar</h4>
+            <p class="tpl-tags"><span class="badge">With photo</span></p>
+            <p>Best for creative and design roles that welcome a photo.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/minimal.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Minimal two-column</h4>
+            <p class="tpl-tags"><span class="badge">No photo</span></p>
+            <p>Best for a clean, modern look without a photo.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/panel.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Grey panel</h4>
+            <p class="tpl-tags"><span class="badge">No photo</span></p>
+            <p>Best for highlighting key skills next to your career history.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/mint.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Mint banner</h4>
+            <p class="tpl-tags"><span class="badge">No photo</span></p>
+            <p>Best for entry-level applicants who want a friendly, easy-to-scan page.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/accent.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Orange accent</h4>
+            <p class="tpl-tags"><span class="badge">With photo</span></p>
+            <p>Best for graphic, marketing, and web roles with a photo.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/navy.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Navy labels</h4>
+            <p class="tpl-tags"><span class="badge">No photo</span></p>
+            <p>Best for students and fresh graduates with education first.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/tech.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Tech</h4>
+            <p class="tpl-tags"><span class="badge">No photo</span></p>
+            <p>Best for technical and IT roles with many tools and projects.</p>
+          </li>
+      </ul>
+      <h3 class="tpl-group">CV formats <span class="count">(10)</span></h3>
+      <ul class="tpl-grid">
+          <li class="tpl-card">
+            <img src="images/templates/cv-classic.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Classic academic</h4>
+            <p class="tpl-tags"><span class="badge">Academic CV</span><span class="badge">No photo</span></p>
+            <p>Best for graduate school, scholarships, research, and teaching applications.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/cv-ph.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Philippine photo header</h4>
+            <p class="tpl-tags"><span class="badge">Philippine-style CV</span><span class="badge">With photo</span></p>
+            <p>Best for local employers and government offices that expect a photo and personal details.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/cv-modern.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Modern CV</h4>
+            <p class="tpl-tags"><span class="badge">Philippine-style CV</span><span class="badge">With photo</span></p>
+            <p>Best for a contemporary CV with a photo for companies and agencies.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/cv-soft.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Soft sidebar</h4>
+            <p class="tpl-tags"><span class="badge">Philippine-style CV</span><span class="badge">With photo</span></p>
+            <p>Best for fresh graduates listing education by level and seminars attended.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/cv-simple.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Simple CV</h4>
+            <p class="tpl-tags"><span class="badge">Philippine-style CV</span><span class="badge">No photo</span></p>
+            <p>Best for quick, plain applications that ask for a CV with personal details.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/cv-portrait.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Portrait header</h4>
+            <p class="tpl-tags"><span class="badge">Philippine-style CV</span><span class="badge">With photo</span></p>
+            <p>Best for service, healthcare, and caregiving roles that expect a photo.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/cv-scholar.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Scholar</h4>
+            <p class="tpl-tags"><span class="badge">Academic CV</span><span class="badge">No photo</span></p>
+            <p>Best for faculty and research positions with long publication lists.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/cv-research.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Research sidebar</h4>
+            <p class="tpl-tags"><span class="badge">Academic CV</span><span class="badge">No photo</span></p>
+            <p>Best for graduate applications with research, grants, and memberships.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/cv-formal.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Government formal</h4>
+            <p class="tpl-tags"><span class="badge">Philippine-style CV</span><span class="badge">With photo</span></p>
+            <p>Best for government offices and agencies that expect a formal, boxed layout.</p>
+          </li>
+          <li class="tpl-card">
+            <img src="images/templates/cv-elegant.webp" alt="" width="480" height="679" loading="lazy" decoding="async">
+            <h4>Elegant</h4>
+            <p class="tpl-tags"><span class="badge">Academic CV</span><span class="badge">No photo</span></p>
+            <p>Best for any CV that should look refined and formal.</p>
+          </li>
+      </ul>
+      <p class="tpl-note">Previews use fictional sample details. Every format works on A4, short bond, long bond, and US Legal paper.</p>
+    </section>
+
+    <!-- Trust: privacy -->
+    <section class="container section" id="privacy" aria-labelledby="privacy-title">
+      <div class="privacy">
+        <div>
+          <h2 id="privacy-title">Your resume details stay with you</h2>
+          <p>Resumes hold personal information like your address, phone number, and birth date. This builder is designed so that information never leaves your device.</p>
+          <ul class="check-list">
+            <li>No account, no sign-up, no email needed.</li>
+            <li>Nothing is uploaded. The site is technically blocked from sending your data anywhere.</li>
+            <li>Your progress survives an accidental refresh, but is deleted when you close the tab.</li>
+            <li>Everything is cleared right after you download your resume.</li>
+          </ul>
+        </div>
+        <div class="privacy-visual" aria-hidden="true">
+          <svg viewBox="0 0 200 200" width="200" height="200"><circle cx="100" cy="100" r="90" fill="currentColor" opacity=".12"/><path d="M100 30 45 54v38c0 35 23 66 55 76 32-10 55-41 55-76V54l-55-24Z" fill="currentColor"/><path d="m82 104 14 14 26-30" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="container section narrow" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <h2 id="faq-title">Frequently asked questions</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Is it really free?</summary>
+          <p>Yes. There is no paid plan, no watermark, and no sign-up.</p>
+        </details>
+        <details>
+          <summary>What happens if I close the tab before downloading?</summary>
+          <p>Your details are deleted. Download your resume before you close the tab. A refresh keeps your progress.</p>
+        </details>
+        <details>
+          <summary>What is the difference between a resume and a CV?</summary>
+          <p>A resume is a short, targeted document for one kind of job, usually 1 to 2 pages. An academic CV is a complete record of your education, research, and teaching with no page limit. In the Philippines, "CV" often means a formal document with a photo and full personal information. Use whichever the job posting asks for.</p>
+        </details>
+        <details>
+          <summary>Should I add a photo to my resume?</summary>
+          <p>Many local Philippine employers expect a formal photo. Many international and online employers prefer no photo. Choose a photo template or the Plain ATS template depending on where you apply.</p>
+        </details>
+        <details>
+          <summary>Which paper size should I use?</summary>
+          <p>Use A4 or short bond (Letter) for most applications. Some government offices ask for long bond. Check the job posting if you are unsure.</p>
+        </details>
+        <details>
+          <summary>Can I edit my resume later?</summary>
+          <p>Because nothing is stored, you will need to enter your details again next time. Keep your downloaded file as your copy.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Final call to action -->
+    <section class="container" aria-labelledby="cta-title">
+      <div class="cta-banner">
+        <h2 id="cta-title">Ready to build your resume?</h2>
+        <p>It takes about 15 minutes. No sign-up needed.</p>
+        <a class="btn btn-pill btn-light" href="dashboard">
+          Start building
+          <span class="btn-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="logo" href="/">
+            <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 32 32"><rect x="5" y="3" width="20" height="26" rx="4" fill="#2e7d32"/><rect x="9" y="9" width="12" height="2.5" rx="1.25" fill="#fff"/><rect x="9" y="14" width="12" height="2" rx="1" fill="#c8e6c9"/><rect x="9" y="18" width="8" height="2" rx="1" fill="#c8e6c9"/><path d="M22 21c4-1 6 1 7 4-3 1-6 0-7-4Z" fill="#66bb6a"/></svg>
+            <span class="logo-text"><span class="logo-name">Tala</span><span class="logo-sub">CV &amp; Resume Maker</span></span>
+          </a>
+          <p>Your record, your way. A free, private CV and resume maker that runs entirely in your browser. "Tala" is Filipino for both record and star.</p>
+        </div>
+        <nav aria-labelledby="footer-builder">
+          <h2 id="footer-builder">Builder</h2>
+          <ul>
+            <li><a href="dashboard">Start building</a></li>
+            <li><a href="#templates">Formats</a></li>
+            <li><a href="#how">How it works</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-help">
+          <h2 id="footer-help">Help</h2>
+          <ul>
+            <li><a href="tutorial?from=home">Tutorial</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#privacy">Privacy</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Tala: CV &amp; Resume Maker</p>
+        <p>No cookies. No tracking. No data stored.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
