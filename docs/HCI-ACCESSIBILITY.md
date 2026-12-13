@@ -274,3 +274,8 @@ The form steps for these sections come in Step 2; every format already knows how
 - Each step has Back, Save, and Next. Save confirms with the time. An unsaved entry blocks leaving the step until it is saved or cancelled.
 - The last step, Finish and download, shows a review of every step, then Print or save as PDF (selectable text, recommended), Download PDF, and Download image. "Done: go to dashboard" is a separate button.
 - Print and download buttons are also in the preview toolbar on every step. Exporting an incomplete document asks for confirmation first. After exporting, a dialog offers to clear all details.
+
+### Tutorial video and slides updated for the new process
+- The video (2 minutes 15 seconds, 25 captions) walks through the full process: choose the document type, fill in personal details, Not applicable, Save, Next, summary, adding work experience with start date and Present, a second entry with an end date, education, marking whole sections not applicable, skills and languages, references "Available upon request", an About Me section, Finish and download, Download PDF, the clear-details dialog, and Done.
+- Each caption stays on screen for at least 2.5 seconds or about 3.3 words per second, whichever is longer, so it can be read in time (supports WCAG 1.2.2).
+- The tutorial now has 7 slides, adding "Add as many entries as you need" and an updated "Print or download" slide.

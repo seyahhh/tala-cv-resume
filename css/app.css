@@ -327,9 +327,9 @@ dialog p { color: var(--muted); }
 .editor-actions { display: flex; gap: .625rem; flex-wrap: wrap; margin-top: .25rem; }
 .example .pre { white-space: pre-line; }
 
-.dates-row { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem 1rem; margin-bottom: 1.25rem; }
+.dates-row { display: grid; grid-template-columns: 1fr; gap: .75rem; margin-bottom: 1.25rem; }
 .dates-hint { grid-column: 1 / -1; margin: 0; }
-@media (max-width: 520px) { .dates-row { grid-template-columns: 1fr; } }
+@media (min-width: 1500px) { .dates-row { grid-template-columns: 1fr 1fr; } }
 .date-field { border: 0; margin: 0 0 1rem; padding: 0; min-width: 0; }
 .dates-row .date-field { margin-bottom: 0; }
 .date-field legend { font-weight: 700; margin-bottom: .375rem; padding: 0; }
